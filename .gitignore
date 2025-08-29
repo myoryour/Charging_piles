@@ -18,8 +18,4 @@
 *.uvgui.*
 *.uvguix.*
 
-$ git config --global user.name "TT" 
-$ git config --global user.email "2742317486@qq.com"  
 
-git config --global user.name "TT"
-git config --global user.email "2742317486@qq.com"
